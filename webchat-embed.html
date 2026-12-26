@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Helpdesk Chatbot</title>
+
+  <link
+    rel="stylesheet"
+    href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css"
+  />
+</head>
+
+<body>
+
+  <div id="edge-chat" style="height: 600px; width: 100%;"></div>
+
+  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+
+  <script>
+    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/6b1b3353-f826-43dd-8486-61217aff3dfe/config")
+      .then((res) => res.json())
+      .then(({ webchat }) =>
+        VdkEdgeWebchat.mount({
+          ...webchat,
+          mode: "embed",
+          baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+          botId: "6b1b3353-f826-43dd-8486-61217aff3dfe",
+          target: document.getElementById("edge-chat")
+        })
+      )
+      .catch((error) => console.error("Webchat loading error:", error));
+  </script>
+
+</body>
+</html>
