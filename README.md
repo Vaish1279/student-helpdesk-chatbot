@@ -202,6 +202,28 @@ Through its knowledge base, behaviour configuration, playbook, and simulation te
 This project helped demonstrate the practical application of artificial intelligence in the education sector and its potential contribution to SDG 4 – Quality Education.
 
 
+● Webchat Integration
+
+The Student Helpdesk Chatbot is published using Botpress Vibe.
+
+The repository includes an HTML embed example that demonstrates
+how the published chatbot can be integrated into a website.
+
+Embed Code: `webchat-embed.html`
+
+● Live Project
+
+https://vdk-viber-runtime-prod.bot.botpress.host/edge/?botId=6b1b3353-f826-43dd-8486-61217aff3dfe
+
+● Development Platform
+
+Botpress Vibe
+
+The original platform-managed chatbot source project is not
+included in this repository. The repository contains project
+documentation, integration code, and screenshots of the
+configuration and testing process.
+
 
 Project: Student Helpdesk Chatbot
 Domain: Artificial Intelligence in Education
